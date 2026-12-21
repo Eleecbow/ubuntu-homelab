@@ -9,6 +9,12 @@ This project documents the development of a self-hosted Ubuntu Server environmen
 
 The environment is hosted on VMware Workstation and remotely administered from both Windows and macOS using SSH.
 
+## Home Lab Dashboard
+
+A centralized dashboard providing live DNS statistics, service availability, system resource utilization, and access to administrative tools.
+
+![Perdomo Home Lab Dashboard](screenshots/homepage-dashboard.png)
+
 ## Technologies
 
 | Technology | Purpose |
