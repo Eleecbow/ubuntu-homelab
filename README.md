@@ -13,7 +13,7 @@ The environment is hosted on VMware Workstation and remotely administered from b
 
 A centralized dashboard providing live DNS statistics, service availability, system resource utilization, and access to administrative tools.
 
-![Perdomo Home Lab Dashboard](screenshots/homepage-dashboard.png)
+![Perdomo Home Lab Dashboard](screenshots/homepage-dashboard.webp)
 
 ## Technologies
 
